@@ -25,6 +25,8 @@
 
 <a href="https://github.com/TheHolyOneZ?tab=repositories"><img src="https://zsync.eu/gh/stats.php?v=1" width="100%" alt="GitHub stats and stack"/></a>
 
+<img src="https://zsync.eu/gh/views.php?v=1" width="100%" alt="Profile views"/>
+
 <a href="https://ko-fi.com/TheHolyOneZ"><img src="https://zsync.eu/gh/support.php?t=kofi&v=1" width="49%" alt="Support on Ko-fi"/></a>
 <a href="https://github.com/sponsors/TheHolyOneZ"><img src="https://zsync.eu/gh/support.php?t=sponsor&v=1" width="49%" alt="Sponsor on GitHub"/></a>
 
